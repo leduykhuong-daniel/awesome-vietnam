@@ -1,0 +1,13 @@
+component_id: OSS-awesome-vietnam
+id: OSS-awesome-vietnam
+name: Awesome Vietnam
+description: Curated list tài nguyên engineering, robotics, AI/ML, system architecture cho cộng đồng Việt Nam
+type: docs
+org: LDK
+version: 0.1.0
+status: building
+lifecycle:
+  current_stage: alpha
+consumes:
+  packs: []
+  engines: []
