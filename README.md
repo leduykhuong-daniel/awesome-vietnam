@@ -57,6 +57,7 @@ Curated list of **engineering, robotics, AI/ML, system architecture** and **tech
 
 - [Awesome Vietnamese NLP](https://github.com/vndee/awsome-vietnamese-nlp) - Bộ sưu tập tài nguyên NLP tiếng Việt (corpus, toolkit, model, sentiment).
 - [Awesome made by Vietnamese](https://github.com/lampts/awesome-made-by-vietnamese) - Dự án AI/ML do developer Việt Nam thực hiện và đóng góp.
+- [Kiểm thử Claude Code skill với ghi chú QA mâu thuẫn](https://github.com/curio-inc/mycrew-claude-skill-starter/blob/85969b70cc695ee68f0556b5bcca26c3757a7f00/guides/vi.md#kiểm-tra-khi-hai-ghi-chú-qa-mâu-thuẫn) - Bài thực hành tiếng Việt dùng dữ liệu CSV giả lập để kiểm tra bản tóm tắt có giữ nguyên hai kết quả QA mâu thuẫn và trạng thái triển khai đang chờ hay không.
 - [Underthesea](https://github.com/undertheseanlp/underthesea) - Vietnamese NLP Toolkit (Python): xử lý tiếng Việt, tokenize, NER, sentiment.
 - [Vietnamese NLP corpus](https://github.com/binhvq/news-corpus) - Tài nguyên corpus và NLP tiếng Việt (ví dụ news corpus).
 - [VnCoreNLP](https://github.com/vncorenlp/VnCoreNLP) - Vietnamese NLP toolkit (tokenize, POS, NER, dependency parsing).
